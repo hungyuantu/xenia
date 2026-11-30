@@ -1,0 +1,15 @@
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key><string>dev.hytu.xenia</string>
+    <key>CFBundleName</key><string>Xenia</string>
+
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleExecutable</key><string>Xenia</string>
+
+    <key>CFBundleShortVersionString</key><string>0.1.0</string>
+    <key>CFBundleVersion</key><string>1</string>
+
+    <key>CFBundleIconName</key><string>Xenia</string>
+    <key>LSUIElement</key><true/>
+</dict>
+</plist>

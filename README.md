@@ -1,9 +1,9 @@
 # Xenia
 
 ```fish
-xcodebuild -quiet
+./build.fish
 and begin; pkill -x Xenia; rm -rf ~/Applications/Xenia.app; end
-and ditto build/Release/Xenia.app ~/Applications/Xenia.app
+and ditto build/release/Xenia.app ~/Applications/Xenia.app
 and open ~/Applications/Xenia.app
 ```
 

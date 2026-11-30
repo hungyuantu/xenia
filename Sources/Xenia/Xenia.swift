@@ -1,8 +1,7 @@
 import AppKit
 import ServiceManagement
 
-@main
-final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuItemValidation {
+@main final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuItemValidation {
   private let statusItem = NSStatusBar.system.statusItem(withLength: NSStatusItem.squareLength)
 
   static func main() {
@@ -18,9 +17,13 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuItemValidation {
     let menu = NSMenu()
     menu.addItem(withTitle: "Open at Login", action: #selector(toggle), keyEquivalent: "")
     menu.addItem(.separator())
-    menu.addItem(withTitle: "Quit", action: #selector(NSApplication.terminate), keyEquivalent: "q")
+    menu.addItem(withTitle: "Quit Xenia", action: #selector(NSApp.terminate), keyEquivalent: "q")
     statusItem.menu = menu
-    statusItem.button?.image = NSImage(named: "Doors")
+    if let image = Bundle.main.image(forResource: "door") {
+      image.size = NSSize(width: 16 * image.size.width / image.size.height, height: 16)
+      image.isTemplate = true
+      statusItem.button?.image = image
+    }
   }
 
   func validateMenuItem(_ item: NSMenuItem) -> Bool {

@@ -1,7 +1,7 @@
 import CoreGraphics
 
-/// Tuned for SANWA SUPPLY GMAERGWBT22BK
-nonisolated enum Mouse {
+/// Tuned for SANWA SUPPLY GMAERGWBT22BK.
+enum Mouse {
   private static let step: Int64 = 3
   private static let unit: Int64 = 10
 
@@ -14,7 +14,7 @@ nonisolated enum Mouse {
   }
 }
 
-private nonisolated extension CGEvent {
+private extension CGEvent {
   subscript(field: CGEventField) -> Int64 {
     get { getIntegerValueField(field) }
     set { setIntegerValueField(field, value: newValue) }

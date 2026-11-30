@@ -11,11 +11,11 @@
 				{
 					"glass": true,
 					"hidden": false,
-					"image-name": "doors.svg",
-					"name": "doors"
+					"image-name": "door.svg",
+					"name": "door"
 				}
 			],
-			"name": "doors",
+			"name": "door",
 			"shadow": {
 				"kind": "neutral",
 				"opacity": 0.5
